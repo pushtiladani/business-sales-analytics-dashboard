@@ -37,7 +37,7 @@ The project explores sales, profit, customer segments, product performance, regi
 
 ## Dashboard Preview
 
-![Business Sales Analytics Dashboard](Dashboard image.png)
+![Business Sales Analytics Dashboard](./Dashboard%20image.png)
 
 ## Project Files
 - `Business_Sales_Analytics_Dashboard.xlsx` – Excel dashboard and analysis.
